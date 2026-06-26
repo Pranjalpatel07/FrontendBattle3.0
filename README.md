@@ -4,6 +4,8 @@
 
 AetherData is a high-performance, interactive landing page showcasing an autonomous, AI-driven data automation platform. Built with React 19, Vite, and Tailwind CSS, the application features smooth animations, micro-interactions, and a dynamic pricing calculator designed to deliver a premium developer-first user experience.
 
+live link - https://frontend-battle3-0-mu.vercel.app/#
+
 ---
 
 ## 🚀 Key Features
