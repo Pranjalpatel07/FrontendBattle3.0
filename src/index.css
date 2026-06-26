@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #172836; /* Oceanic Noir */
+}
+::-webkit-scrollbar-thumb {
+  background: #114C5A; /* Nocturnal Expedition */
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #D9E8E2; /* Mystic Mint */
+}
+
+/* Custom CSS Micro-interactions and Utilities */
+@layer utilities {
+  .glow-border-active {
+    box-shadow: 0 0 15px rgba(255, 200, 1, 0.3), inset 0 0 15px rgba(255, 200, 1, 0.15);
+  }
+  
+  .glow-border-mint {
+    box-shadow: 0 0 15px rgba(217, 232, 226, 0.2);
+  }
+
+  .glow-text-forsythia {
+    text-shadow: 0 0 10px rgba(255, 200, 1, 0.4);
+  }
+
+  .glow-text-saffron {
+    text-shadow: 0 0 10px rgba(255, 153, 50, 0.4);
+  }
+}
+
+/* Custom animation keyframes */
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+.cursor-blink {
+  animation: blink 1s step-end infinite;
+}
+
+@keyframes pulse-slow {
+  0%, 100% { opacity: 0.15; transform: scale(1); }
+  50% { opacity: 0.3; transform: scale(1.05); }
+}
+
+.ambient-pulse {
+  animation: pulse-slow 8s ease-in-out infinite;
+}
